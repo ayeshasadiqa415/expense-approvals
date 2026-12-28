@@ -2,6 +2,8 @@
 
 An app for submitting expenses and getting them approved by the right people. Built with Vue 3, TypeScript, Pinia and PrimeVue.
 
+**[Open the live demo](https://ayeshasadiqa415.github.io/expense-approvals/)**
+
 ![A manager deciding on an expense that would go over the team's budget](docs/screenshot.png)
 
 ## What it does
